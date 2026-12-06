@@ -26,11 +26,6 @@
   "require-dev": {
     "friendsofphp/php-cs-fixer": "^2.12"
   },
-  "extra": {
-    "branch-alias": {
-      "dev-master": "4.0.x-dev"
-    }
-  },
   "minimum-stability": "dev",
   "prefer-stable": true
 }
