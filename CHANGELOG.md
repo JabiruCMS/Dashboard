@@ -1,5 +1,8 @@
 # Dashboard Module
 
+## v13.1.1 (2026-12-30)
+ * Czech wording: "Dashboard" instead of "Nástěnka"
+
 ## v13.1 (2026-12-30)
  * [FEATURE] the module holds its own translation strings, with Czech added; update together with the Translation module v13.2, which no longer carries them
 
